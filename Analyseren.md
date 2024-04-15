@@ -14,5 +14,5 @@ _Met Progressive Enhancement kun je er voor zorgen dat een website het altijd do
 * Aan de hand van collega images responsive maken volgens PE.
 
 ## Week 3
+* 8 Mei sprint review
 * Afmaken
-* Sprint-review
