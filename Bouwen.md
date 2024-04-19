@@ -34,19 +34,7 @@ h2 {
     color: var(--primary-dark-color);
 }
 ```
-
-```html
-        <%- include('./partials/section.ejs', { 
-            data: data, 
-            item: 'book', 
-            listClass: 'boeken_lijst', 
-            scrollAmount: 200,             
-            title: 'Jouw recent bekeken leeslijst: ',
-            title_span: "boeken",
-            description: "Deze boeken heb je toegevoegd aan jouw leeslijst en wil je ooit nog lezen!",
-            linkText: 'Bekijk Leeslijst' }) %>
-    </article>
-```
+Voorheen had ik hier meer tekst en button-content die helemaal niet specifiek is per carrousel, dit heb ik weggehaald.
 
 ```html
         <%- include('./partials/section.ejs', { 
