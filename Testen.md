@@ -13,4 +13,4 @@ Heb dat verholpen met deze code:
 
 Daarmee gingen mijn image laad tijden naar beneden.
 <img width="614" alt="Screenshot 2024-04-24 at 11 03 12" src="https://github.com/rutgerkock/user-experience-enhanced-website/assets/114153177/4895a0a1-32c4-4038-8f12-9da2cd14b03f">
-<img width="614" alt="Screenshot 2024-04-24 at 11 03 12" src="https://github.com/rutgerkock/user-experience-enhanced-website/assets/114153177/3d4b0593-229a-4e33-a788-94c4c0c69072">
+<img width="615" alt="Screenshot 2024-04-24 at 11 03 53" src="https://github.com/rutgerkock/user-experience-enhanced-website/assets/114153177/79e51dd2-8ef0-457b-85b1-c92ba847d491">
