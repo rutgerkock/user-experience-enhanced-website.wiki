@@ -17,7 +17,7 @@ Daarmee gingen mijn image laad tijden naar beneden.
 <img width="615" alt="Screenshot 2024-04-24 at 11 03 53" src="https://github.com/rutgerkock/user-experience-enhanced-website/assets/114153177/79e51dd2-8ef0-457b-85b1-c92ba847d491">
 
 ## /user_select
-Ook op de user-select pagina heb ik de tijden drastisch verbeterd. 
+Ook op de user-select pagina heb ik de tijden drastisch verbeterd. Ik pas hier ook het formaat van een afbeelding aan, waardoor de afbeelding van bijna 13mb naar 1.1mb gaat.
 <img width="614" alt="Screenshot 2024-04-24 at 11 15 09" src="https://github.com/rutgerkock/user-experience-enhanced-website/assets/114153177/de2f431a-421a-4396-a95f-e8be5b2927c3">
 <img width="610" alt="Screenshot 2024-04-24 at 11 15 32" src="https://github.com/rutgerkock/user-experience-enhanced-website/assets/114153177/452c63bf-b05b-40f0-bc74-277ca05b6d50">
 
