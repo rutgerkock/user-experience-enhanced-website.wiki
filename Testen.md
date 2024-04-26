@@ -28,3 +28,14 @@ Ook op de user-select pagina heb ik de tijden drastisch verbeterd. Ik pas hier o
     <img onclick="window.location.href='/home/<%= profile.id %>'"src="https://fdnd-agency.directus.app/assets/<%= profile.avatar%>"/>
 </picture>
 ```
+
+## Lazy loading
+Ook heb ik mochten de nieuwere afbeelding formaten niet beschikbaar zijn een lazy-loading functie toegevoegd zodat wanneer de afbeeldingen niet snel geladen kunnen worden, ze ook geen prioriteit hebben.
+
+```html
+<picture>
+    <source srcset="https://fdnd-agency.directus.app/assets/<%= filteredItem.afbeelding %>?format=avif" type="image/avif">
+    <source srcset="https://fdnd-agency.directus.app/assets/<%= filteredItem.afbeelding %>?format=webp" type="image/webp">
+    <img loading="lazy" src="https://fdnd-agency.directus.app/assets/<%= filteredItem.afbeelding %>" alt="<%= filteredItem.title %> Image">
+</picture>
+```
