@@ -42,4 +42,4 @@ Ook heb ik mochten de nieuwere afbeelding formaten niet beschikbaar zijn een laz
 
 
 # Feedback 26 april
-Geen werkwoorden in URL, in de app.get/post/fetch vertel je al wat ie doet.
+Geen werkwoorden in URL, in de app.get/post/fetch vertel je al wat ie doet. Denken aan comments in code. Eerst neppe data gebruiken, gaat om dynamische data niet per se om data uit een server. Eerst formulier maken, met neppe data, database kan later. 
