@@ -39,3 +39,7 @@ Ook heb ik mochten de nieuwere afbeelding formaten niet beschikbaar zijn een laz
     <img loading="lazy" src="https://fdnd-agency.directus.app/assets/<%= filteredItem.afbeelding %>" alt="<%= filteredItem.title %> Image">
 </picture>
 ```
+
+
+# Feedback 26 april
+Geen werkwoorden in URL, in de app.get/post/fetch vertel je al wat ie doet.
