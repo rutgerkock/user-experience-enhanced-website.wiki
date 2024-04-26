@@ -29,7 +29,7 @@ Ook op de user-select pagina heb ik de tijden drastisch verbeterd. Ik pas hier o
 </picture>
 ```
 
-## Lazy loading
+# Lazy loading
 Ook heb ik mochten de nieuwere afbeelding formaten niet beschikbaar zijn een lazy-loading functie toegevoegd zodat wanneer de afbeeldingen niet snel geladen kunnen worden, ze ook geen prioriteit hebben.
 
 ```html
