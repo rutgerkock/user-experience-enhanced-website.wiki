@@ -41,5 +41,11 @@ Ook heb ik mochten de nieuwere afbeelding formaten niet beschikbaar zijn een laz
 ```
 
 
+# Progressive enhancement
+Tijdens het bouwen heb ik rekening gehouden met dat basisfunctionaliteit altijd functioneert. Mijn pagina's zijn zonder Javascript niet fraai, maar wel bruikbaar, voorheen gebruikte ik bijv. onclick functies voor het wisselen van pagina's, door mijn html een betere structuur te geven heb ik hier <a> elementen van gemaakt waardoor ik nu zonder javascript kan navigeren. 
+
+Als bijv. javascript wel aan staat maar bepaalde functies in CSS niet functioneren, zoals scroll-snap, dan kan de gebruiker nog steeds gebruik maken van elementen doordat ze scrollbaar zijn.
+
+
 # Feedback 26 april
 Geen werkwoorden in URL, in de app.get/post/fetch vertel je al wat ie doet. Denken aan comments in code. Eerst neppe data gebruiken, gaat om dynamische data niet per se om data uit een server. Eerst formulier maken, met neppe data, database kan later. ```<li>``` onclick bijzonder lelijk, die ```<a>```. 
