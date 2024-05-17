@@ -53,7 +53,8 @@ Voorheen had ik hier meer tekst en button-content die helemaal niet specifiek is
 # Like button
 Ik heb de like-button verwerkt in mijn carrousel component, zodat ik hem gemakkelijk kan hergebruiken. De basisfuncties werken in HTML en de button wordt mooier/prettiger om te gebruiken door het gebruik van CSS en er komt extra feedback met JS. Ik gebruik een SVG element om via de CSS de kleur te kunnen veranderen. Zie 
 
-```.heart-button:hover svg {
+```
+.heart-button:hover svg {
     fill: #f00; 
     transform: scale(1.2); 
 }
