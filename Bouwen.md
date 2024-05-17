@@ -48,3 +48,26 @@ Voorheen had ik hier meer tekst en button-content die helemaal niet specifiek is
             linkText: 'Bekijk Luisterlijst' }) %>
     </article>
 ```
+
+
+# Like button
+Ik heb de like-button verwerkt in mijn carrousel component, zodat ik hem gemakkelijk kan hergebruiken. De basisfuncties werken in HTML en de button wordt mooier/prettiger om te gebruiken door het gebruik van CSS en er komt extra feedback met JS. Ik gebruik een SVG element om via de CSS de kleur te kunnen veranderen. Zie 
+
+```.heart-button:hover svg {
+    fill: #f00; 
+    transform: scale(1.2); 
+}
+```
+
+```
+<button onclick="console.log('itemId:', '<%= filteredItem.id %>'); addToFavorites('<%= filteredItem.id %>'); alert('Item successfully added to favorites!');" type="button" class="heart-button">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+        <path class="filled" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5c0-2.5 2.02-4.5 4.5-4.5 1.74 0 3.29.99 4.5 2.45C13.21 4.49 14.76 3.5 16.5 3.5 18.98 3.5 22 5.5 22 8.5c0 3.78-3.4 6.86-8.55 11.53L12 21.35z"/>
+        <path d="M0 0h24v24H0z" fill="none"/>
+    </svg>
+</button>
+
+```
+
+De button is verrijkt door het gebruiken van een alert in JS, die een melding kan geven om de gebruiker te voorzien van extra feedback.
+
