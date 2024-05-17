@@ -72,3 +72,4 @@ Ik heb de like-button verwerkt in mijn carrousel component, zodat ik hem gemakke
 
 De button is verrijkt door het gebruiken van een alert in JS, die een melding kan geven om de gebruiker te voorzien van extra feedback.
 
+De knop functioneert met minimale vereisten, wordt steeds prettiger om te gebruiken en voorziet de gebruiker in meerdere lagen van feedback wanneer mogelijk.
